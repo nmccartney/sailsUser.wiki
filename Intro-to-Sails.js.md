@@ -25,3 +25,8 @@ Zend, Laravel, CodeIgniter, Cake, Grails, Django, ASP.NET MVC, or Rails
 ####Sails CLI tools.
 - sails new [app name]
 - sails generate api user
+
+####Flexibility
+- Generators - adding and overriding in Sails CLI. exp: sails generate model User
+- Adapters - for integrating into Waterline. exp: sails-postgres, sails-mysql, sails-mongo
+- Hooks - overriding and injecting new functionality
