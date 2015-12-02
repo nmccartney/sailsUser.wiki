@@ -4,7 +4,9 @@ Sails is a Real-time MVC framework built on Node.
 
 Convention-over-configuration philosophy. 
 
-Uses Express for handling HTTP requests and Socket.IO for managing WebSockets.
+####Express & Socket.IO as Middleware
+- Express for handling HTTP requests
+- Socket.IO for managing WebSockets.
 - low-level access to these are available.
 
 #### Waterline - powerful ORM.
