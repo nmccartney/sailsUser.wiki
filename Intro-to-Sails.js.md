@@ -1,5 +1,7 @@
 Sails is a Real-time MVC framework built on Node.
 
+The Sails framework was developed by Mike McNeil with the support of Treeline and Balderdash.
+
 Convention-over-configuration philosophy. 
 
 Purposely made to use similar methodologies as other MVC web application frameworks like...
