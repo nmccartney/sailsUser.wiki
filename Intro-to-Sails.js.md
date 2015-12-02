@@ -1,5 +1,3 @@
-### This will be a short intro to Sails.js
-
 Sails is a Real-time MVC framework built on Node.
 
 Convention-over-configuration philosophy. 
