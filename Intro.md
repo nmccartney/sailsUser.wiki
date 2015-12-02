@@ -1,3 +1,13 @@
-### This will be a short intro to Sails.js 0.11
+### This will be a short intro to Sails.js
 
-Sails.js is a Real-time MVC Framework.
+Sails is a Real-time MVC framework built on Node.
+
+Convention-over-configuration philosophy. 
+
+Uses Express for handling HTTP requests and Socket.IO for managing WebSockets.
+- low-level access to these are available.
+
+Asset pipeline - Grunt is included in Sails. 
+- support includes LESS, SASS, Stylus, CoffeeScript, JST, Jade, Handlebars
+- development and production tasks are already configured.
+- Gulp instead? Overriding Grunt is possible through sails-hooks.
