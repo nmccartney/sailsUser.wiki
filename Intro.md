@@ -15,6 +15,6 @@ Uses Express for handling HTTP requests and Socket.IO for managing WebSockets.
 - development and production tasks are already configured.
 - Gulp instead? Overriding Grunt is possible through sails-hooks.
 
-Sails CLI tools.
+####Sails CLI tools.
 - sails new [app name]
 - sails generate api user
