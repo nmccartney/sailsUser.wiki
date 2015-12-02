@@ -4,6 +4,9 @@ Sails is a Real-time MVC framework built on Node.
 
 Convention-over-configuration philosophy. 
 
+Purposely made to use similar methodologies as other MVC web application frameworks like...
+Zend, Laravel, CodeIgniter, Cake, Grails, Django, ASP.NET MVC, or Rails
+
 ####Express & Socket.IO as Middleware
 - Express for handling HTTP requests
 - Socket.IO for managing WebSockets.
@@ -11,6 +14,8 @@ Convention-over-configuration philosophy.
 
 #### Waterline - powerful ORM.
 - support includes MySQL, MongoDB, PostgreSQL, Redis, and local disk.
+- relational model - one-to-many, many-to-many
+- multiple associations per-model even across different databases
 
 #### Asset pipeline - Grunt is included in Sails. 
 - support includes LESS, SASS, Stylus, CoffeeScript, JST, Jade, Handlebars
