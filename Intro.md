@@ -7,10 +7,10 @@ Convention-over-configuration philosophy.
 Uses Express for handling HTTP requests and Socket.IO for managing WebSockets.
 - low-level access to these are available.
 
-Waterline - powerful ORM.
+#### Waterline - powerful ORM.
 - support includes MySQL, MongoDB, PostgreSQL, Redis, and local disk.
 
-Asset pipeline - Grunt is included in Sails. 
+#### Asset pipeline - Grunt is included in Sails. 
 - support includes LESS, SASS, Stylus, CoffeeScript, JST, Jade, Handlebars
 - development and production tasks are already configured.
 - Gulp instead? Overriding Grunt is possible through sails-hooks.
