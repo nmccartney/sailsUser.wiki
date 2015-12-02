@@ -22,11 +22,12 @@ Zend, Laravel, CodeIgniter, Cake, Grails, Django, ASP.NET MVC, or Rails
 - development and production tasks are already configured.
 - Gulp instead? Overriding Grunt is possible through sails-hooks.
 
-####Sails CLI tools.
-- sails new [app name]
-- sails generate api user
-
-####Flexibility
+#### Flexibility
 - Generators - adding and overriding in Sails CLI. exp: sails generate model User
 - Adapters - for integrating into Waterline. exp: sails-postgres, sails-mysql, sails-mongo
 - Hooks - overriding and injecting new functionality
+
+#### Other
+- includes CLI tools
+- includes Internationalization 
+- includes Mocka as test suite
