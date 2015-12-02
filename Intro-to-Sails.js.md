@@ -7,7 +7,7 @@ Convention-over-configuration philosophy.
 Purposely made to use similar methodologies as other MVC web application frameworks like...
 Zend, Laravel, CodeIgniter, Cake, Grails, Django, ASP.NET MVC, or Rails
 
-####Express & Socket.IO as Middleware
+####Express & Socket.IO
 - Express for handling HTTP requests
 - Socket.IO for managing WebSockets.
 - low-level access to these are available.
